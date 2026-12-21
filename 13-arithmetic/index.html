@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Arithmetic Operations</title>
+</head>
+<body>
+<h1>Arithmetic Operations</h1>
+<input type="number" id="a" placeholder="First number">
+<input type="number" id="b" placeholder="Second number">
+<button onclick="calc()">Calculate</button>
+<p id="out"></p>
+<script>
+function calc() {
+  let a = Number(document.getElementById("a").value);
+  let b = Number(document.getElementById("b").value);
+  document.getElementById("out").innerHTML =
+    "Addition: " + (a + b) + "<br>" +
+    "Subtraction: " + (a - b) + "<br>" +
+    "Multiplication: " + (a * b) + "<br>" +
+    "Division: " + (a / b) + "<br>" +
+    "Modulus: " + (a % b);
+}
+</script>
+</body>
+</html>

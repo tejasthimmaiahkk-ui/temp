@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Responsive Layout</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+}
+header, footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+}
+.card {
+  flex: 1 1 250px;
+  margin: 10px;
+  padding: 20px;
+  background: lightblue;
+}
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+<body>
+<header><h1>Responsive Layout</h1></header>
+<div class="container">
+<div class="card"><h3>HTML</h3><p>Structure of the page.</p></div>
+<div class="card"><h3>CSS</h3><p>Style of the page.</p></div>
+<div class="card"><h3>JavaScript</h3><p>Behaviour of the page.</p></div>
+</div>
+<footer>Resize the window to see the layout change</footer>
+</body>
+</html>

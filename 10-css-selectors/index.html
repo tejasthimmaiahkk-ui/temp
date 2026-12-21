@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Selectors</title>
+<style>
+body {
+  background-color: #f0f8ff;
+  font-family: Verdana, sans-serif;
+}
+h1 {
+  color: navy;
+  font-size: 32px;
+}
+#intro {
+  color: #8b0000;
+  font-style: italic;
+}
+.box {
+  background-color: rgb(255, 228, 196);
+  font-weight: bold;
+}
+p span {
+  color: green;
+}
+.banner {
+  background-image: linear-gradient(to right, orange, yellow);
+  background-repeat: no-repeat;
+  padding: 20px;
+  font-family: "Georgia", serif;
+}
+a:hover {
+  color: red;
+}
+</style>
+</head>
+<body>
+<h1>CSS Selectors</h1>
+<p id="intro">ID selector</p>
+<p class="box">Class selector</p>
+<p>Descendant selector: <span>this span is green</span></p>
+<div class="banner">Background properties</div>
+<p><a href="#">Hover over this link</a></p>
+</body>
+</html>
