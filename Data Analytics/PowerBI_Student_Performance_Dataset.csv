@@ -1,0 +1,241 @@
+Student_ID,Student_Name,Department,Semester,Academic_Year,Gender,Subject,Internal_Marks,External_Marks,Total_Marks,Maximum_Marks,Percentage,Attendance_Percentage,Result
+MCA001,Aarav Reddy,MCA,1,2026-2027,Female,Python Programming,19,39,58,100,58,73,Pass
+MCA001,Aarav Reddy,MCA,1,2026-2027,Female,Statistics,15,68,83,100,83,99,Pass
+MCA001,Aarav Reddy,MCA,1,2026-2027,Female,Data Analytics,14,62,76,100,76,92,Pass
+MCA001,Aarav Reddy,MCA,1,2026-2027,Female,Database Management,13,26,39,100,39,70,Fail
+MCA002,Ananya Iyer,MCA,2,2025-2026,Female,Python Programming,18,66,84,100,84,99,Pass
+MCA002,Ananya Iyer,MCA,2,2025-2026,Female,Statistics,25,39,64,100,64,93,Pass
+MCA002,Ananya Iyer,MCA,2,2025-2026,Female,Data Analytics,20,25,45,100,45,75,Pass
+MCA002,Ananya Iyer,MCA,2,2025-2026,Female,Database Management,25,46,71,100,71,82,Pass
+MCA003,Arjun Shetty,MCA,2,2026-2027,Female,Python Programming,15,30,45,100,45,89,Pass
+MCA003,Arjun Shetty,MCA,2,2026-2027,Female,Statistics,15,47,62,100,62,87,Pass
+MCA003,Arjun Shetty,MCA,2,2026-2027,Female,Data Analytics,20,27,47,100,47,94,Pass
+MCA003,Arjun Shetty,MCA,2,2026-2027,Female,Database Management,15,49,64,100,64,70,Pass
+MCA004,Diya Nair,MCA,3,2025-2026,Male,Python Programming,14,27,41,100,41,79,Pass
+MCA004,Diya Nair,MCA,3,2025-2026,Male,Statistics,21,30,51,100,51,79,Pass
+MCA004,Diya Nair,MCA,3,2025-2026,Male,Data Analytics,15,49,64,100,64,82,Pass
+MCA004,Diya Nair,MCA,3,2025-2026,Male,Database Management,26,65,91,100,91,88,Pass
+MCA005,Ishaan Das,MCA,2,2026-2027,Male,Python Programming,18,67,85,100,85,82,Pass
+MCA005,Ishaan Das,MCA,2,2026-2027,Male,Statistics,14,63,77,100,77,75,Pass
+MCA005,Ishaan Das,MCA,2,2026-2027,Male,Data Analytics,19,35,54,100,54,94,Pass
+MCA005,Ishaan Das,MCA,2,2026-2027,Male,Database Management,24,42,66,100,66,100,Pass
+MCA006,Kavya Patel,MCA,2,2025-2026,Male,Python Programming,19,27,46,100,46,85,Pass
+MCA006,Kavya Patel,MCA,2,2025-2026,Male,Statistics,24,42,66,100,66,69,Pass
+MCA006,Kavya Patel,MCA,2,2025-2026,Male,Data Analytics,18,61,79,100,79,85,Pass
+MCA006,Kavya Patel,MCA,2,2025-2026,Male,Database Management,18,66,84,100,84,96,Pass
+MCA007,Rohan Rao,MCA,4,2025-2026,Male,Python Programming,20,33,53,100,53,80,Pass
+MCA007,Rohan Rao,MCA,4,2025-2026,Male,Statistics,20,62,82,100,82,92,Pass
+MCA007,Rohan Rao,MCA,4,2025-2026,Male,Data Analytics,24,48,72,100,72,79,Pass
+MCA007,Rohan Rao,MCA,4,2025-2026,Male,Database Management,16,57,73,100,73,96,Pass
+MCA008,Meera Kumar,MCA,1,2025-2026,Female,Python Programming,16,65,81,100,81,75,Pass
+MCA008,Meera Kumar,MCA,1,2025-2026,Female,Statistics,25,63,88,100,88,69,Pass
+MCA008,Meera Kumar,MCA,1,2025-2026,Female,Data Analytics,24,49,73,100,73,94,Pass
+MCA008,Meera Kumar,MCA,1,2025-2026,Female,Database Management,28,41,69,100,69,100,Pass
+MCA009,Rahul Menon,MCA,1,2026-2027,Female,Python Programming,22,32,54,100,54,83,Pass
+MCA009,Rahul Menon,MCA,1,2026-2027,Female,Statistics,25,35,60,100,60,94,Pass
+MCA009,Rahul Menon,MCA,1,2026-2027,Female,Data Analytics,12,41,53,100,53,97,Pass
+MCA009,Rahul Menon,MCA,1,2026-2027,Female,Database Management,17,57,74,100,74,71,Pass
+MCA010,Priya Sharma,MCA,3,2025-2026,Female,Python Programming,23,35,58,100,58,99,Pass
+MCA010,Priya Sharma,MCA,3,2025-2026,Female,Statistics,28,25,53,100,53,85,Pass
+MCA010,Priya Sharma,MCA,3,2025-2026,Female,Data Analytics,27,26,53,100,53,72,Pass
+MCA010,Priya Sharma,MCA,3,2025-2026,Female,Database Management,23,44,67,100,67,80,Pass
+MCA011,Aditya Reddy,MCA,1,2025-2026,Female,Python Programming,14,56,70,100,70,69,Pass
+MCA011,Aditya Reddy,MCA,1,2025-2026,Female,Statistics,16,33,49,100,49,95,Pass
+MCA011,Aditya Reddy,MCA,1,2025-2026,Female,Data Analytics,17,41,58,100,58,98,Pass
+MCA011,Aditya Reddy,MCA,1,2025-2026,Female,Database Management,25,38,63,100,63,99,Pass
+MCA012,Sneha Iyer,MCA,2,2026-2027,Male,Python Programming,23,53,76,100,76,98,Pass
+MCA012,Sneha Iyer,MCA,2,2026-2027,Male,Statistics,26,32,58,100,58,80,Pass
+MCA012,Sneha Iyer,MCA,2,2026-2027,Male,Data Analytics,19,29,48,100,48,86,Pass
+MCA012,Sneha Iyer,MCA,2,2026-2027,Male,Database Management,12,62,74,100,74,100,Pass
+MCA013,Vikram Shetty,MCA,2,2025-2026,Female,Python Programming,14,65,79,100,79,68,Pass
+MCA013,Vikram Shetty,MCA,2,2025-2026,Female,Statistics,19,29,48,100,48,67,Pass
+MCA013,Vikram Shetty,MCA,2,2025-2026,Female,Data Analytics,22,29,51,100,51,97,Pass
+MCA013,Vikram Shetty,MCA,2,2025-2026,Female,Database Management,19,42,61,100,61,96,Pass
+MCA014,Nisha Nair,MCA,2,2026-2027,Female,Python Programming,19,55,74,100,74,91,Pass
+MCA014,Nisha Nair,MCA,2,2026-2027,Female,Statistics,18,31,49,100,49,71,Pass
+MCA014,Nisha Nair,MCA,2,2026-2027,Female,Data Analytics,25,47,72,100,72,92,Pass
+MCA014,Nisha Nair,MCA,2,2026-2027,Female,Database Management,25,54,79,100,79,68,Pass
+MCA015,Kiran Das,MCA,1,2026-2027,Female,Python Programming,22,31,53,100,53,80,Pass
+MCA015,Kiran Das,MCA,1,2026-2027,Female,Statistics,18,37,55,100,55,99,Pass
+MCA015,Kiran Das,MCA,1,2026-2027,Female,Data Analytics,26,33,59,100,59,92,Pass
+MCA015,Kiran Das,MCA,1,2026-2027,Female,Database Management,17,42,59,100,59,94,Pass
+MCA016,Aisha Patel,MCA,2,2026-2027,Female,Python Programming,15,28,43,100,43,99,Pass
+MCA016,Aisha Patel,MCA,2,2026-2027,Female,Statistics,12,30,42,100,42,80,Pass
+MCA016,Aisha Patel,MCA,2,2026-2027,Female,Data Analytics,17,51,68,100,68,96,Pass
+MCA016,Aisha Patel,MCA,2,2026-2027,Female,Database Management,27,38,65,100,65,90,Pass
+MCA017,Varun Rao,MCA,1,2026-2027,Female,Python Programming,12,49,61,100,61,81,Pass
+MCA017,Varun Rao,MCA,1,2026-2027,Female,Statistics,26,43,69,100,69,92,Pass
+MCA017,Varun Rao,MCA,1,2026-2027,Female,Data Analytics,27,34,61,100,61,77,Pass
+MCA017,Varun Rao,MCA,1,2026-2027,Female,Database Management,21,38,59,100,59,68,Pass
+MCA018,Pooja Kumar,MCA,1,2025-2026,Male,Python Programming,13,62,75,100,75,95,Pass
+MCA018,Pooja Kumar,MCA,1,2025-2026,Male,Statistics,28,58,86,100,86,75,Pass
+MCA018,Pooja Kumar,MCA,1,2025-2026,Male,Data Analytics,13,57,70,100,70,70,Pass
+MCA018,Pooja Kumar,MCA,1,2025-2026,Male,Database Management,17,29,46,100,46,69,Pass
+MCA019,Sanjay Menon,MCA,2,2025-2026,Male,Python Programming,19,62,81,100,81,67,Pass
+MCA019,Sanjay Menon,MCA,2,2025-2026,Male,Statistics,14,51,65,100,65,98,Pass
+MCA019,Sanjay Menon,MCA,2,2025-2026,Male,Data Analytics,22,41,63,100,63,78,Pass
+MCA019,Sanjay Menon,MCA,2,2025-2026,Male,Database Management,22,40,62,100,62,81,Pass
+MCA020,Neha Sharma,MCA,4,2026-2027,Female,Python Programming,26,45,71,100,71,69,Pass
+MCA020,Neha Sharma,MCA,4,2026-2027,Female,Statistics,12,54,66,100,66,71,Pass
+MCA020,Neha Sharma,MCA,4,2026-2027,Female,Data Analytics,14,59,73,100,73,78,Pass
+MCA020,Neha Sharma,MCA,4,2026-2027,Female,Database Management,28,41,69,100,69,73,Pass
+MBA021,Manoj Reddy,MBA,3,2025-2026,Female,Business Analytics,23,43,66,100,66,75,Pass
+MBA021,Manoj Reddy,MBA,3,2025-2026,Female,Financial Management,26,59,85,100,85,84,Pass
+MBA021,Manoj Reddy,MBA,3,2025-2026,Female,Marketing Management,28,25,53,100,53,100,Pass
+MBA021,Manoj Reddy,MBA,3,2025-2026,Female,Business Statistics,21,67,88,100,88,71,Pass
+MBA022,Divya Iyer,MBA,2,2025-2026,Male,Business Analytics,15,60,75,100,75,74,Pass
+MBA022,Divya Iyer,MBA,2,2025-2026,Male,Financial Management,20,43,63,100,63,78,Pass
+MBA022,Divya Iyer,MBA,2,2025-2026,Male,Marketing Management,22,38,60,100,60,81,Pass
+MBA022,Divya Iyer,MBA,2,2025-2026,Male,Business Statistics,28,56,84,100,84,81,Pass
+MBA023,Akash Shetty,MBA,1,2026-2027,Female,Business Analytics,20,27,47,100,47,65,Pass
+MBA023,Akash Shetty,MBA,1,2026-2027,Female,Financial Management,22,33,55,100,55,81,Pass
+MBA023,Akash Shetty,MBA,1,2026-2027,Female,Marketing Management,17,53,70,100,70,100,Pass
+MBA023,Akash Shetty,MBA,1,2026-2027,Female,Business Statistics,25,60,85,100,85,65,Pass
+MBA024,Riya Nair,MBA,1,2025-2026,Female,Business Analytics,13,48,61,100,61,100,Pass
+MBA024,Riya Nair,MBA,1,2025-2026,Female,Financial Management,16,52,68,100,68,73,Pass
+MBA024,Riya Nair,MBA,1,2025-2026,Female,Marketing Management,13,44,57,100,57,88,Pass
+MBA024,Riya Nair,MBA,1,2025-2026,Female,Business Statistics,13,47,60,100,60,78,Pass
+MBA025,Naveen Das,MBA,2,2026-2027,Female,Business Analytics,25,64,89,100,89,74,Pass
+MBA025,Naveen Das,MBA,2,2026-2027,Female,Financial Management,19,35,54,100,54,76,Pass
+MBA025,Naveen Das,MBA,2,2026-2027,Female,Marketing Management,25,26,51,100,51,76,Pass
+MBA025,Naveen Das,MBA,2,2026-2027,Female,Business Statistics,22,51,73,100,73,80,Pass
+MBA026,Shreya Patel,MBA,3,2025-2026,Female,Business Analytics,24,27,51,100,51,95,Pass
+MBA026,Shreya Patel,MBA,3,2025-2026,Female,Financial Management,19,37,56,100,56,94,Pass
+MBA026,Shreya Patel,MBA,3,2025-2026,Female,Marketing Management,23,44,67,100,67,79,Pass
+MBA026,Shreya Patel,MBA,3,2025-2026,Female,Business Statistics,19,26,45,100,45,77,Pass
+MBA027,Siddharth Rao,MBA,4,2026-2027,Male,Business Analytics,14,42,56,100,56,87,Pass
+MBA027,Siddharth Rao,MBA,4,2026-2027,Male,Financial Management,28,50,78,100,78,99,Pass
+MBA027,Siddharth Rao,MBA,4,2026-2027,Male,Marketing Management,22,26,48,100,48,72,Pass
+MBA027,Siddharth Rao,MBA,4,2026-2027,Male,Business Statistics,20,36,56,100,56,81,Pass
+MBA028,Lakshmi Kumar,MBA,1,2026-2027,Female,Business Analytics,23,45,68,100,68,92,Pass
+MBA028,Lakshmi Kumar,MBA,1,2026-2027,Female,Financial Management,28,32,60,100,60,89,Pass
+MBA028,Lakshmi Kumar,MBA,1,2026-2027,Female,Marketing Management,18,41,59,100,59,67,Pass
+MBA028,Lakshmi Kumar,MBA,1,2026-2027,Female,Business Statistics,25,25,50,100,50,98,Pass
+MBA029,Harish Menon,MBA,2,2026-2027,Male,Business Analytics,14,67,81,100,81,86,Pass
+MBA029,Harish Menon,MBA,2,2026-2027,Male,Financial Management,22,67,89,100,89,72,Pass
+MBA029,Harish Menon,MBA,2,2026-2027,Male,Marketing Management,21,57,78,100,78,84,Pass
+MBA029,Harish Menon,MBA,2,2026-2027,Male,Business Statistics,25,45,70,100,70,90,Pass
+MBA030,Tanvi Sharma,MBA,3,2025-2026,Female,Business Analytics,25,67,92,100,92,89,Pass
+MBA030,Tanvi Sharma,MBA,3,2025-2026,Female,Financial Management,17,64,81,100,81,84,Pass
+MBA030,Tanvi Sharma,MBA,3,2025-2026,Female,Marketing Management,24,60,84,100,84,65,Pass
+MBA030,Tanvi Sharma,MBA,3,2025-2026,Female,Business Statistics,21,43,64,100,64,78,Pass
+MBA031,Aarav Reddy,MBA,4,2026-2027,Male,Business Analytics,26,53,79,100,79,78,Pass
+MBA031,Aarav Reddy,MBA,4,2026-2027,Male,Financial Management,28,55,83,100,83,75,Pass
+MBA031,Aarav Reddy,MBA,4,2026-2027,Male,Marketing Management,14,43,57,100,57,97,Pass
+MBA031,Aarav Reddy,MBA,4,2026-2027,Male,Business Statistics,22,30,52,100,52,80,Pass
+MBA032,Ananya Iyer,MBA,3,2025-2026,Female,Business Analytics,16,26,42,100,42,67,Pass
+MBA032,Ananya Iyer,MBA,3,2025-2026,Female,Financial Management,19,55,74,100,74,69,Pass
+MBA032,Ananya Iyer,MBA,3,2025-2026,Female,Marketing Management,26,51,77,100,77,77,Pass
+MBA032,Ananya Iyer,MBA,3,2025-2026,Female,Business Statistics,24,56,80,100,80,90,Pass
+MBA033,Arjun Shetty,MBA,2,2025-2026,Female,Business Analytics,15,52,67,100,67,79,Pass
+MBA033,Arjun Shetty,MBA,2,2025-2026,Female,Financial Management,17,58,75,100,75,94,Pass
+MBA033,Arjun Shetty,MBA,2,2025-2026,Female,Marketing Management,13,60,73,100,73,80,Pass
+MBA033,Arjun Shetty,MBA,2,2025-2026,Female,Business Statistics,15,54,69,100,69,73,Pass
+MBA034,Diya Nair,MBA,4,2026-2027,Male,Business Analytics,28,52,80,100,80,100,Pass
+MBA034,Diya Nair,MBA,4,2026-2027,Male,Financial Management,26,35,61,100,61,95,Pass
+MBA034,Diya Nair,MBA,4,2026-2027,Male,Marketing Management,26,41,67,100,67,80,Pass
+MBA034,Diya Nair,MBA,4,2026-2027,Male,Business Statistics,20,58,78,100,78,96,Pass
+MBA035,Ishaan Das,MBA,2,2026-2027,Male,Business Analytics,14,43,57,100,57,80,Pass
+MBA035,Ishaan Das,MBA,2,2026-2027,Male,Financial Management,20,46,66,100,66,85,Pass
+MBA035,Ishaan Das,MBA,2,2026-2027,Male,Marketing Management,14,33,47,100,47,74,Pass
+MBA035,Ishaan Das,MBA,2,2026-2027,Male,Business Statistics,19,49,68,100,68,74,Pass
+MBA036,Kavya Patel,MBA,2,2026-2027,Female,Business Analytics,25,46,71,100,71,99,Pass
+MBA036,Kavya Patel,MBA,2,2026-2027,Female,Financial Management,26,51,77,100,77,68,Pass
+MBA036,Kavya Patel,MBA,2,2026-2027,Female,Marketing Management,18,51,69,100,69,89,Pass
+MBA036,Kavya Patel,MBA,2,2026-2027,Female,Business Statistics,12,61,73,100,73,89,Pass
+MBA037,Rohan Rao,MBA,4,2026-2027,Female,Business Analytics,21,49,70,100,70,91,Pass
+MBA037,Rohan Rao,MBA,4,2026-2027,Female,Financial Management,19,56,75,100,75,79,Pass
+MBA037,Rohan Rao,MBA,4,2026-2027,Female,Marketing Management,20,52,72,100,72,96,Pass
+MBA037,Rohan Rao,MBA,4,2026-2027,Female,Business Statistics,12,49,61,100,61,86,Pass
+MBA038,Meera Kumar,MBA,4,2026-2027,Female,Business Analytics,16,64,80,100,80,99,Pass
+MBA038,Meera Kumar,MBA,4,2026-2027,Female,Financial Management,12,50,62,100,62,66,Pass
+MBA038,Meera Kumar,MBA,4,2026-2027,Female,Marketing Management,14,66,80,100,80,92,Pass
+MBA038,Meera Kumar,MBA,4,2026-2027,Female,Business Statistics,16,54,70,100,70,76,Pass
+MBA039,Rahul Menon,MBA,1,2026-2027,Male,Business Analytics,22,38,60,100,60,94,Pass
+MBA039,Rahul Menon,MBA,1,2026-2027,Male,Financial Management,22,46,68,100,68,89,Pass
+MBA039,Rahul Menon,MBA,1,2026-2027,Male,Marketing Management,20,51,71,100,71,81,Pass
+MBA039,Rahul Menon,MBA,1,2026-2027,Male,Business Statistics,14,55,69,100,69,66,Pass
+MBA040,Priya Sharma,MBA,1,2025-2026,Male,Business Analytics,14,66,80,100,80,67,Pass
+MBA040,Priya Sharma,MBA,1,2025-2026,Male,Financial Management,12,40,52,100,52,77,Pass
+MBA040,Priya Sharma,MBA,1,2025-2026,Male,Marketing Management,12,64,76,100,76,74,Pass
+MBA040,Priya Sharma,MBA,1,2025-2026,Male,Business Statistics,19,33,52,100,52,95,Pass
+MCom041,Aditya Reddy,M.Com,1,2026-2027,Female,Accounting,20,48,68,100,68,75,Pass
+MCom041,Aditya Reddy,M.Com,1,2026-2027,Female,Financial Analysis,15,35,50,100,50,84,Pass
+MCom041,Aditya Reddy,M.Com,1,2026-2027,Female,Business Research,15,62,77,100,77,66,Pass
+MCom041,Aditya Reddy,M.Com,1,2026-2027,Female,Corporate Finance,21,61,82,100,82,89,Pass
+MCom042,Sneha Iyer,M.Com,4,2025-2026,Female,Accounting,19,31,50,100,50,84,Pass
+MCom042,Sneha Iyer,M.Com,4,2025-2026,Female,Financial Analysis,15,61,76,100,76,67,Pass
+MCom042,Sneha Iyer,M.Com,4,2025-2026,Female,Business Research,23,59,82,100,82,92,Pass
+MCom042,Sneha Iyer,M.Com,4,2025-2026,Female,Corporate Finance,23,29,52,100,52,97,Pass
+MCom043,Vikram Shetty,M.Com,3,2026-2027,Female,Accounting,27,31,58,100,58,92,Pass
+MCom043,Vikram Shetty,M.Com,3,2026-2027,Female,Financial Analysis,23,65,88,100,88,94,Pass
+MCom043,Vikram Shetty,M.Com,3,2026-2027,Female,Business Research,16,52,68,100,68,76,Pass
+MCom043,Vikram Shetty,M.Com,3,2026-2027,Female,Corporate Finance,28,66,94,100,94,82,Pass
+MCom044,Nisha Nair,M.Com,4,2026-2027,Male,Accounting,20,45,65,100,65,80,Pass
+MCom044,Nisha Nair,M.Com,4,2026-2027,Male,Financial Analysis,14,42,56,100,56,93,Pass
+MCom044,Nisha Nair,M.Com,4,2026-2027,Male,Business Research,19,54,73,100,73,89,Pass
+MCom044,Nisha Nair,M.Com,4,2026-2027,Male,Corporate Finance,22,26,48,100,48,96,Pass
+MCom045,Kiran Das,M.Com,3,2026-2027,Female,Accounting,18,47,65,100,65,81,Pass
+MCom045,Kiran Das,M.Com,3,2026-2027,Female,Financial Analysis,22,42,64,100,64,82,Pass
+MCom045,Kiran Das,M.Com,3,2026-2027,Female,Business Research,12,58,70,100,70,77,Pass
+MCom045,Kiran Das,M.Com,3,2026-2027,Female,Corporate Finance,14,40,54,100,54,91,Pass
+MCom046,Aisha Patel,M.Com,4,2026-2027,Female,Accounting,27,53,80,100,80,66,Pass
+MCom046,Aisha Patel,M.Com,4,2026-2027,Female,Financial Analysis,14,43,57,100,57,79,Pass
+MCom046,Aisha Patel,M.Com,4,2026-2027,Female,Business Research,24,40,64,100,64,84,Pass
+MCom046,Aisha Patel,M.Com,4,2026-2027,Female,Corporate Finance,23,55,78,100,78,100,Pass
+MCom047,Varun Rao,M.Com,3,2026-2027,Male,Accounting,23,54,77,100,77,82,Pass
+MCom047,Varun Rao,M.Com,3,2026-2027,Male,Financial Analysis,21,41,62,100,62,79,Pass
+MCom047,Varun Rao,M.Com,3,2026-2027,Male,Business Research,15,37,52,100,52,85,Pass
+MCom047,Varun Rao,M.Com,3,2026-2027,Male,Corporate Finance,15,59,74,100,74,76,Pass
+MCom048,Pooja Kumar,M.Com,2,2026-2027,Female,Accounting,20,62,82,100,82,98,Pass
+MCom048,Pooja Kumar,M.Com,2,2026-2027,Female,Financial Analysis,21,31,52,100,52,77,Pass
+MCom048,Pooja Kumar,M.Com,2,2026-2027,Female,Business Research,21,39,60,100,60,88,Pass
+MCom048,Pooja Kumar,M.Com,2,2026-2027,Female,Corporate Finance,17,44,61,100,61,65,Pass
+MCom049,Sanjay Menon,M.Com,2,2025-2026,Male,Accounting,13,60,73,100,73,83,Pass
+MCom049,Sanjay Menon,M.Com,2,2025-2026,Male,Financial Analysis,16,65,81,100,81,96,Pass
+MCom049,Sanjay Menon,M.Com,2,2025-2026,Male,Business Research,15,25,40,100,40,83,Pass
+MCom049,Sanjay Menon,M.Com,2,2025-2026,Male,Corporate Finance,27,55,82,100,82,93,Pass
+MCom050,Neha Sharma,M.Com,3,2025-2026,Female,Accounting,20,55,75,100,75,72,Pass
+MCom050,Neha Sharma,M.Com,3,2025-2026,Female,Financial Analysis,14,50,64,100,64,96,Pass
+MCom050,Neha Sharma,M.Com,3,2025-2026,Female,Business Research,14,61,75,100,75,68,Pass
+MCom050,Neha Sharma,M.Com,3,2025-2026,Female,Corporate Finance,16,34,50,100,50,84,Pass
+MCom051,Manoj Reddy,M.Com,1,2025-2026,Female,Accounting,25,63,88,100,88,79,Pass
+MCom051,Manoj Reddy,M.Com,1,2025-2026,Female,Financial Analysis,28,49,77,100,77,93,Pass
+MCom051,Manoj Reddy,M.Com,1,2025-2026,Female,Business Research,26,44,70,100,70,92,Pass
+MCom051,Manoj Reddy,M.Com,1,2025-2026,Female,Corporate Finance,21,61,82,100,82,68,Pass
+MCom052,Divya Iyer,M.Com,1,2025-2026,Female,Accounting,20,67,87,100,87,70,Pass
+MCom052,Divya Iyer,M.Com,1,2025-2026,Female,Financial Analysis,17,40,57,100,57,76,Pass
+MCom052,Divya Iyer,M.Com,1,2025-2026,Female,Business Research,14,35,49,100,49,65,Pass
+MCom052,Divya Iyer,M.Com,1,2025-2026,Female,Corporate Finance,25,53,78,100,78,95,Pass
+MCom053,Akash Shetty,M.Com,3,2025-2026,Female,Accounting,21,43,64,100,64,94,Pass
+MCom053,Akash Shetty,M.Com,3,2025-2026,Female,Financial Analysis,14,68,82,100,82,79,Pass
+MCom053,Akash Shetty,M.Com,3,2025-2026,Female,Business Research,20,65,85,100,85,77,Pass
+MCom053,Akash Shetty,M.Com,3,2025-2026,Female,Corporate Finance,25,32,57,100,57,99,Pass
+MCom054,Riya Nair,M.Com,2,2026-2027,Female,Accounting,16,29,45,100,45,68,Pass
+MCom054,Riya Nair,M.Com,2,2026-2027,Female,Financial Analysis,17,44,61,100,61,83,Pass
+MCom054,Riya Nair,M.Com,2,2026-2027,Female,Business Research,26,32,58,100,58,94,Pass
+MCom054,Riya Nair,M.Com,2,2026-2027,Female,Corporate Finance,21,50,71,100,71,82,Pass
+MCom055,Naveen Das,M.Com,4,2025-2026,Male,Accounting,13,52,65,100,65,85,Pass
+MCom055,Naveen Das,M.Com,4,2025-2026,Male,Financial Analysis,20,26,46,100,46,70,Pass
+MCom055,Naveen Das,M.Com,4,2025-2026,Male,Business Research,19,68,87,100,87,66,Pass
+MCom055,Naveen Das,M.Com,4,2025-2026,Male,Corporate Finance,20,61,81,100,81,67,Pass
+MCom056,Shreya Patel,M.Com,2,2026-2027,Male,Accounting,20,36,56,100,56,92,Pass
+MCom056,Shreya Patel,M.Com,2,2026-2027,Male,Financial Analysis,27,30,57,100,57,95,Pass
+MCom056,Shreya Patel,M.Com,2,2026-2027,Male,Business Research,23,51,74,100,74,86,Pass
+MCom056,Shreya Patel,M.Com,2,2026-2027,Male,Corporate Finance,22,67,89,100,89,71,Pass
+MCom057,Siddharth Rao,M.Com,2,2026-2027,Male,Accounting,27,43,70,100,70,90,Pass
+MCom057,Siddharth Rao,M.Com,2,2026-2027,Male,Financial Analysis,13,54,67,100,67,70,Pass
+MCom057,Siddharth Rao,M.Com,2,2026-2027,Male,Business Research,22,41,63,100,63,85,Pass
+MCom057,Siddharth Rao,M.Com,2,2026-2027,Male,Corporate Finance,15,50,65,100,65,97,Pass
+MCom058,Lakshmi Kumar,M.Com,1,2026-2027,Male,Accounting,13,37,50,100,50,98,Pass
+MCom058,Lakshmi Kumar,M.Com,1,2026-2027,Male,Financial Analysis,23,64,87,100,87,96,Pass
+MCom058,Lakshmi Kumar,M.Com,1,2026-2027,Male,Business Research,26,28,54,100,54,78,Pass
+MCom058,Lakshmi Kumar,M.Com,1,2026-2027,Male,Corporate Finance,20,60,80,100,80,73,Pass
+MCom059,Harish Menon,M.Com,3,2026-2027,Male,Accounting,15,26,41,100,41,80,Pass
+MCom059,Harish Menon,M.Com,3,2026-2027,Male,Financial Analysis,17,44,61,100,61,100,Pass
+MCom059,Harish Menon,M.Com,3,2026-2027,Male,Business Research,12,60,72,100,72,91,Pass
+MCom059,Harish Menon,M.Com,3,2026-2027,Male,Corporate Finance,14,39,53,100,53,72,Pass
+MCom060,Tanvi Sharma,M.Com,4,2025-2026,Female,Accounting,27,43,70,100,70,97,Pass
+MCom060,Tanvi Sharma,M.Com,4,2025-2026,Female,Financial Analysis,20,51,71,100,71,95,Pass
+MCom060,Tanvi Sharma,M.Com,4,2025-2026,Female,Business Research,27,40,67,100,67,94,Pass
+MCom060,Tanvi Sharma,M.Com,4,2025-2026,Female,Corporate Finance,16,49,65,100,65,77,Pass
